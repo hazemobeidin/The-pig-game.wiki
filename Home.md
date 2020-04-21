@@ -1,2 +1,2 @@
 # Welcome to the The-pig-game wiki!
-![](Screenshot1.png)
+![](https://github.com/hazemobeidin/The-pig-game/blob/master/Screenshot1.png)
